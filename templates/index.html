@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Attachment extractor</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="container">
+    <img src="/static/Heemstede-logo22.svg" alt="Logo" class="logo" />
+    <h1>Combineer bijlagen en andere bestanden</h1>
+
+    <div id="drop-area" class="drop-area">
+      <p>Sleep hier je bestanden naartoe (PDF, JPG, PNG, EML) of click hier om te selecteren</p>
+      <input type="file" id="fileElem" multiple accept=".pdf,.png,.jpg,.jpeg,.eml" />
+    </div>
+
+    <div id="file-list" class="file-list" aria-live="polite"></div>
+
+    <div class="controls">
+      <button id="mergeBtn" class="btn" disabled>Start</button>
+      <button id="clearBtn" class="btn btn-muted" disabled>Verwijder</button>
+    </div>
+
+    <div id="status" class="status"></div>
+
+
+    <div id="result" class="result" style="display:none;">
+      <p>Samenvoeging gereed: <a id="download-link" href="#" target="_blank" rel="noopener">Download merged PDF</a></p>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
